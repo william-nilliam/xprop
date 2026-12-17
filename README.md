@@ -1,6 +1,6 @@
 # xProp
 
-xProp is a Google Workspace add-on for Google Calendar. Calendar integrations can attach key-value metadata to events through the Calendar API, but the standard event details UI does not show it. xProp brings those extended properties into the Calendar side panel so users can inspect or maintain them without calling the API directly.
+xProp is a Google Workspace add-on for Google Calendar. Calendar integrations can attach key-value metadata to events through the Calendar API, but the standard event details UI does not show it. xProp brings those extended properties into the Calendar side panel (CardService) so users can inspect or maintain them without calling the API directly.
 
 **Deployment status.** The repository provides source code and an example manifest for an Apps Script test deployment. No live deployment or Google Workspace Marketplace listing has been verified.
 
